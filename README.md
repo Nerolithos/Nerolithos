@@ -38,7 +38,6 @@
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white)
-<br>
 
 ### Experience
 
@@ -47,7 +46,7 @@
 
 - <p>
     <img src="./assets/SPDB.png" height="24" alt="SPDB logo">
-    &nbsp;·&nbsp;
+    &nbsp;
     <img src="./assets/FTC.png" height="24" alt="Bund FTC logo">
     &nbsp;
     <img src="https://img.shields.io/static/v1?label=Internship&message=SPDB%20%2F%20Bund%20FTC&color=005BAC&style=flat-square">
@@ -56,7 +55,6 @@
   </p>
 
 
-<br>
 
 ### Data Science
 ![D3.js](https://img.shields.io/static/v1?label=&message=D3.js&color=F9A03C&style=flat-square&logo=d3dotjs&logoColor=white)
