@@ -1,8 +1,7 @@
 <div align="center">
 
 
-
-## Nerolithos
+# Nerolithos
 
 **CSE Undergraduate · Full-stack Dev · Tools Engineer · AI4B**
 
@@ -23,8 +22,9 @@
 ## About Me
 
 - 🎓 BSc · Y3 CSE UG from **CUHKSZ**
+
 - 🛠️ Interested in **AI agents, visualization, automation, practical LLM applications, marketing & finance, NOAI-drawing, chemistry & mineralogy**  
--  🎨 Uses **Procreate** and **GarageBand** for game art&music dev / Fanfic
+- 🎨 Uses **Procreate** and **GarageBand** for game art&music dev / Fanfic
 
 ## Tech Stack
 
@@ -42,21 +42,19 @@
 
 ### Experience
 
-![Meituan AI Hackathon](https://img.shields.io/static/v1?label=Hackathon&message=Meituan%201st%20AI%20Hackathon&color=FFD100&style=flat-square&logo=meituan&logoColor=black)
-&nbsp;·&nbsp; Built AI-powered delivery optimization
+- ![Meituan AI Hackathon](https://img.shields.io/static/v1?label=Hackathon&message=Meituan%201st%20AI%20Hackathon&color=FFD100&style=flat-square&logo=meituan&logoColor=black)
+  &nbsp;·&nbsp; Built AI-powered delivery optimization
 
+- <p>
+    <img src="./assets/SPDB.png" height="24" alt="SPDB logo">
+    &nbsp;·&nbsp;
+    <img src="./assets/FTC.png" height="24" alt="Bund FTC logo">
+    &nbsp;
+    <img src="https://img.shields.io/static/v1?label=Internship&message=SPDB%20%2F%20Bund%20FTC&color=005BAC&style=flat-square">
+    &nbsp;
+    <img src="https://img.shields.io/static/v1?label=Focus&message=AI4B%20PM%20OPC%5Fpolicy%20BDR&color=1D4ED8&style=flat-square">
+  </p>
 
-
-<p>
-  <img src="./assets/SPDB.png" height="24" alt="SPDB logo">
-  &nbsp;·&nbsp;
-  <img src="./assets/FTC.png" height="24" alt="Bund FTC logo">
-  &nbsp;
-  <img src="https://img.shields.io/static/v1?label=Internship&message=SPDB%20- Bund%20FTC&color=005BAC&style=flat-square">
-  &nbsp;
-  &nbsp;
-  <img src="https://img.shields.io/static/v1?label=Focus&message=AI4B%20PM%20OPC_policy%20BDR&color=1D4ED8&style=flat-square">
-</p>
 
 <br>
 
