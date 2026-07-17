@@ -3,8 +3,6 @@
 
 # Nerolithos
 
-**CSE Undergraduate · Full-stack Dev · Tools Engineer · AI4B**
-
 <p>
   <img src="https://img.shields.io/badge/Email-nerolithos%40hotmail.com-red?style=flat-square&logo=gmail&logoColor=white">
   <img src="https://img.shields.io/static/v1?label=Website&message=blog.nero-lithos.com&color=black&style=flat-square&logo=google-chrome&logoColor=white">
@@ -21,9 +19,9 @@
 
 ## About Me
 
-- 🎓 BSc · Y3 CSE UG from **CUHKSZ**
+- 🎓 BSc · Y3 CSE UG from **CUHKSZ**, Full-stack Dev and Tools Engineer
 
-- 🛠️ Interested in **AI agents, visualization, automation, practical LLM applications, marketing & finance, NOAI-drawing, chemistry & mineralogy**  
+- 🛠️ Interested in **AI agents, Infovis, automation, AI4B, marketing & finance, NoAIArt, chemistry & mineralogy, GUI design**
 - 🎨 Uses **Procreate** and **GarageBand** for game art&music dev / Fanfic
 
 ## Tech Stack
@@ -60,7 +58,7 @@
 ![D3.js](https://img.shields.io/static/v1?label=&message=D3.js&color=F9A03C&style=flat-square&logo=d3dotjs&logoColor=white)
 ![Tableau](https://img.shields.io/static/v1?label=&message=Tableau&color=E97627&style=flat-square&logo=tableau&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-&nbsp;·&nbsp; InfoVis &nbsp;·&nbsp; Document automation &nbsp;·&nbsp; Data analysis
+&nbsp;·&nbsp; Visualization &nbsp;·&nbsp; Document automation &nbsp;·&nbsp; Data analysis
 
 
 
