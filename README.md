@@ -3,6 +3,8 @@
 
 # Nerolithos
 
+**Y3 CSE UG from CUHKSZ, Full-stack Dev and Tools Engineer**
+
 <p>
   <img src="https://img.shields.io/badge/Email-nerolithos%40hotmail.com-red?style=flat-square&logo=gmail&logoColor=white">
   <img src="https://img.shields.io/static/v1?label=Website&message=blog.nero-lithos.com&color=black&style=flat-square&logo=google-chrome&logoColor=white">
@@ -18,8 +20,6 @@
 </div>
 
 ## About Me
-
-- 🎓 BSc · Y3 CSE UG from **CUHKSZ**, Full-stack Dev and Tools Engineer
 
 - 🛠️ Interested in **AI agents, Infovis, automation, AI4B, marketing & finance, NoAIArt, chemistry & mineralogy, GUI design**
 - 🎨 Uses **Procreate** and **GarageBand** for game art&music dev / Fanfic
@@ -40,7 +40,7 @@
 ### Experience
 
 - ![Meituan AI Hackathon](https://img.shields.io/static/v1?label=Hackathon&message=Meituan%201st%20AI%20Hackathon&color=FFD100&style=flat-square&logo=meituan&logoColor=black)
-  &nbsp;·&nbsp; Built AI-powered delivery optimization
+  &nbsp;·&nbsp; Built AI-powered delivery optimization&nbsp;·&nbsp; May 2026
 
 - <p>
     <img src="./assets/SPDB.png" height="24" alt="SPDB logo">
@@ -50,7 +50,7 @@
     <img src="https://img.shields.io/static/v1?label=Internship&message=SPDB%20%2F%20Bund%20FTC&color=005BAC&style=flat-square">
     &nbsp;
     <img src="https://img.shields.io/static/v1?label=Focus&message=AI4B%20PM%20OPC%5Fpolicy%20BDR&color=1D4ED8&style=flat-square">
-  </p>
+  </p>&nbsp;·&nbsp; Jun~Aug 2026
 
 
 
