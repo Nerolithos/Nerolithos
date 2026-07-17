@@ -50,7 +50,8 @@
     <img src="https://img.shields.io/static/v1?label=Internship&message=SPDB%20%2F%20Bund%20FTC&color=005BAC&style=flat-square">
     &nbsp;
     <img src="https://img.shields.io/static/v1?label=Focus&message=AI4B%20PM%20OPC%5Fpolicy%20BDR&color=1D4ED8&style=flat-square">
-  </p>&nbsp;·&nbsp; Jun~Aug 2026
+  &nbsp;·&nbsp; Jun~Aug 2026
+  </p>
 
 
 
