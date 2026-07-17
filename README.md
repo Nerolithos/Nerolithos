@@ -1,4 +1,7 @@
 <div align="center">
+
+
+
 ## Nerolithos
 
 **CSE Undergraduate · Full-stack Dev · Tools Engineer · AI4B**
@@ -15,6 +18,7 @@
   <br>
   <img src="./assets/line.png" width="120" alt="Line QR Code">
 </details>
+</div>
 
 ## About Me
 
@@ -34,8 +38,6 @@
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white)
-&nbsp;·&nbsp; SQL &nbsp;·&nbsp; Shell scripting (zsh patching)
-
 <br>
 
 ### Experience
