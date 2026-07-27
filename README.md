@@ -39,8 +39,8 @@
 
 ### Experience
 
-- ![Meituan AI Hackathon](https://img.shields.io/static/v1?label=Hackathon&message=Meituan%201st%20AI%20Hackathon&color=FFD100&style=flat-square&logo=meituan&logoColor=black)
-  &nbsp;·&nbsp; Built AI-powered delivery optimization&nbsp;·&nbsp; May 2026
+- ![Meituan AI Hackathon](https://img.shields.io/static/v1?label=Hackathon&message=Meituan%201st%20AI%20Hackathon&color=FFD100&style=flat-square&logo=meituan&logoColor=white)
+  &nbsp;·&nbsp; Built AI-powered delivery optimization with @W111aaam&nbsp;·&nbsp; May 2026
 
 - <p>
     <img src="./assets/SPDB.png" height="24" alt="SPDB logo">
@@ -52,6 +52,8 @@
     <img src="https://img.shields.io/static/v1?label=Focus&message=AI4B%20PM%20OPC%5Fpolicy%20BDR&color=1D4ED8&style=flat-square">
   &nbsp;·&nbsp; Jun~Aug 2026
   </p>
+
+- ![AdventureX](https://img.shields.io/static/v1?label=Hackathon&message=AdventureX%202026&color=ff8400&style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyMjQgMjI0Ij48cGF0aCBmaWxsPSIjZmZmIiBkPSJNMTk5IDM1TDE5NiAzMkwxOTEgMzNMMTE2IDEwN0w4MSA1N0w3OSA1N0w3MyA2MUw3NCA5N0w3MyAxMDlMNzEgMTEyTDE4IDExMkwxNiAxMThMMTkgMTIxTDcwIDEyMkw2NSAxNDNMNTYgMTY0TDUwIDE3Mkw1MCAxNzZMNTUgMTc5TDk2IDEzOUwxMDggMTI5TDE1NSAxODRMMTU5IDE4N0wxNjQgMTg2TDE2NSAxODFMMTI1IDEyMkwxNDMgMTIxTDE0NSAxMThMMTQ0IDExMkwxMjcgMTA5TDE5OSAzOFpNMTU3IDExNEwxNTcgMTE5TDE1OSAxMjFMMTcxIDEyMUwxNzMgMTE5TDE3MiAxMTJMMTU5IDExMloiLz48L3N2Zz4%3D) · Built NeuroTrip with @PharC
 
 
 
