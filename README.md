@@ -55,6 +55,8 @@
 
 - ![AdventureX](https://img.shields.io/static/v1?label=Hackathon&message=AdventureX%202026&color=ff8400&style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyMjQgMjI0Ij48cGF0aCBmaWxsPSIjZmZmIiBkPSJNMTk5IDM1TDE5NiAzMkwxOTEgMzNMMTE2IDEwN0w4MSA1N0w3OSA1N0w3MyA2MUw3NCA5N0w3MyAxMDlMNzEgMTEyTDE4IDExMkwxNiAxMThMMTkgMTIxTDcwIDEyMkw2NSAxNDNMNTYgMTY0TDUwIDE3Mkw1MCAxNzZMNTUgMTc5TDk2IDEzOUwxMDggMTI5TDE1NSAxODRMMTU5IDE4N0wxNjQgMTg2TDE2NSAxODFMMTI1IDEyMkwxNDMgMTIxTDE0NSAxMThMMTQ0IDExMkwxMjcgMTA5TDE5OSAzOFpNMTU3IDExNEwxNTcgMTE5TDE1OSAxMjFMMTcxIDEyMUwxNzMgMTE5TDE3MiAxMTJMMTU5IDExMloiLz48L3N2Zz4%3D) · Built NeuroTrip with @PharC
 
+- Awarded Dean's List of SDS: AY2024~2025 and AY2025~2026 (So you can trust in [my notes](https://blog.nero-lithos.com/categories/))
+
 
 
 ### Data Science
