@@ -3,7 +3,14 @@
 
 # Nerolithos
 
-**Y3 CSE UG from CUHKSZ, Full-stack Dev, AI Engineer, Pixiv artist, and current job as web admin**
+<p>
+  <a href="https://github.com/Nerolithos/Bathophobia" title="Bathophobia">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/bathophobia-pet-dark.gif">
+      <img src="./assets/bathophobia-pet.gif" width="480" alt="Y3 CSE UG from CUHKSZ, Full-stack Dev, AI Engineer, Pixiv artist, and current job as web admin">
+    </picture>
+  </a>
+</p>
 
 <p>
   <img src="https://img.shields.io/badge/Email-nerolithos%40hotmail.com-red?style=flat-square&logo=gmail&logoColor=white">
@@ -17,12 +24,6 @@
   <br>
   <img src="./assets/line.png" width="120" alt="Line QR Code">
 </details>
-
-<p>
-  <a href="https://github.com/Nerolithos/Bathophobia">
-    <img src="./assets/bathophobia-pet.gif" width="384" alt="Bathophobia explorer walking across a grassy ledge">
-  </a>
-</p>
 </div>
 
 ## About Me
