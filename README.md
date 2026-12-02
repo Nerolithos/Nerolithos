@@ -17,6 +17,12 @@
   <br>
   <img src="./assets/line.png" width="120" alt="Line QR Code">
 </details>
+
+<p>
+  <a href="https://github.com/Nerolithos/Bathophobia">
+    <img src="./assets/bathophobia-pet.gif" width="384" alt="Bathophobia explorer walking across a grassy ledge">
+  </a>
+</p>
 </div>
 
 ## About Me
