@@ -1,0 +1,43 @@
+name: Update Bathophobia profile pet
+
+"on":
+  schedule:
+    - cron: '0,15 7,22 * * *'
+      timezone: Asia/Shanghai
+    - cron: '0,15 0 1 1,4,7,10 *'
+      timezone: Asia/Shanghai
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/scripts/select_bathophobia_pet.py'
+      - '.github/workflows/bathophobia-pet.yml'
+      - 'assets/bathophobia/**'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: bathophobia-profile-pet
+
+jobs:
+  update:
+    if: github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+
+      - name: Update and publish the current scene
+        run: |
+          python3 .github/scripts/select_bathophobia_pet.py
+          if git diff --quiet -- README.md; then
+            exit 0
+          fi
+
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- README.md
+          git commit -m 'Update Bathophobia profile pet'
+          git push origin "HEAD:$GITHUB_REF"
