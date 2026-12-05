@@ -14,7 +14,7 @@
 
 <p>
   <img src="https://img.shields.io/badge/Email-nerolithos%40hotmail.com-red?style=flat-square&logo=gmail&logoColor=white">
-  <img src="https://img.shields.io/static/v1?label=Website&message=blog.nero-lithos.com&color=black&style=flat-square&logo=google-chrome&logoColor=white">
+  <a href="https://blog.nero-lithos.com/"><img src="https://img.shields.io/static/v1?label=Website&message=blog.nero-lithos.com&color=black&style=flat-square&logo=google-chrome&logoColor=white" alt="Website: blog.nero-lithos.com"></a>
   <img src="https://img.shields.io/badge/Based%20in-Shenzhen%20%2F%20Shanghai-blue?style=flat-square">
 </p>
 <details>
