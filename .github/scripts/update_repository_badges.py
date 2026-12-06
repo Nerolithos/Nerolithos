@@ -4,14 +4,13 @@ import argparse
 import json
 import os
 from pathlib import Path
-from urllib.error import HTTPError
 from urllib.parse import quote
 from urllib.request import Request, urlopen
 
 ASSETS = Path(__file__).resolve().parents[2] / "assets" / "github-stats"
 API = "https://api.github.com"
 STAR = "M8 1.5 10 5.6l4.5.7-3.2 3.1.7 4.5L8 11.8 4 13.9l.7-4.5-3.2-3.1L6 5.6 8 1.5Z"
-BRANCH = "M4.5 5.5v5m0-2h4.2a3 3 0 0 0 3-3m-7.2-3a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3Zm0 8a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3Zm7.2-8a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3Z"
+FORK = "M4.5 5.5v1a3.5 3.5 0 0 0 7 0v-1M8 10v.5M4.5 2.5a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3Zm7 0a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3ZM8 10.5a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3Z"
 
 
 def pages(endpoint: str, headers: dict[str, str], query: str = ""):
@@ -35,15 +34,8 @@ def totals(owner: str) -> tuple[int, int, int]:
 
     repositories = list(pages(f"/users/{quote(owner, safe='')}/repos", headers, "&type=owner"))
     stars = sum(repo["stargazers_count"] for repo in repositories)
-    branches = 0
-    for repo in repositories:
-        path = "/repos/" + "/".join(quote(part, safe="") for part in repo["full_name"].split("/")) + "/branches"
-        try:
-            branches += sum(1 for _ in pages(path, headers))
-        except HTTPError as error:
-            if error.code != 409 or "empty" not in json.load(error).get("message", "").lower():
-                raise
-    return len(repositories), stars, branches
+    forks = sum(repo["forks_count"] for repo in repositories)
+    return len(repositories), stars, forks
 
 
 def badge(label: str, count: int, label_width: int, icon: str) -> str:
@@ -74,15 +66,15 @@ def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("owner")
     args = parser.parse_args()
-    repositories, stars, branches = totals(args.owner)
+    repositories, stars, forks = totals(args.owner)
     images = {
         "stars.svg": badge("Stars", stars, 58, STAR),
-        "branches.svg": badge("Branches", branches, 83, BRANCH),
+        "forks.svg": badge("Forks", forks, 59, FORK),
     }
     ASSETS.mkdir(parents=True, exist_ok=True)
     for filename, image in images.items():
         (ASSETS / filename).write_text(image, encoding="utf-8")
-    print(f"{repositories} public repositories, {stars} stars, {branches} branches")
+    print(f"{repositories} public repositories, {stars} stars, {forks} forks")
 
 
 if __name__ == "__main__":
