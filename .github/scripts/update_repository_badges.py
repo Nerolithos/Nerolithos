@@ -3,11 +3,14 @@
 import argparse
 import json
 import os
+import re
+from hashlib import sha256
 from pathlib import Path
 from urllib.parse import quote, urlencode
 from urllib.request import Request, urlopen
 
-ASSETS = Path(__file__).resolve().parents[2] / "assets" / "github-stats"
+ROOT = Path(__file__).resolve().parents[2]
+BADGE_LINK = re.compile(r"\./assets/github-stats/(?P<name>stars|forks)(?:-[0-9a-f]{12})?\.svg(?=\))")
 API = "https://api.github.com"
 STAR = "M8 1.5 10 5.6l4.5.7-3.2 3.1.7 4.5L8 11.8 4 13.9l.7-4.5-3.2-3.1L6 5.6 8 1.5Z"
 FORK = "M4.5 5.5v1a3.5 3.5 0 0 0 7 0v-1M8 10v.5M4.5 2.5a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3Zm7 0a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3ZM8 10.5a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3Z"
@@ -86,18 +89,43 @@ def badge(label: str, count: int, label_width: int, icon: str) -> str:
 '''
 
 
+def publish_badges(root: Path, images: dict[str, str]) -> None:
+    readme = root / "README.md"
+    original = readme.read_text(encoding="utf-8")
+    matches = list(BADGE_LINK.finditer(original))
+    if sorted(match["name"] for match in matches) != sorted(images):
+        raise ValueError("Expected one README image link for each repository badge")
+
+    assets = root / "assets" / "github-stats"
+    assets.mkdir(parents=True, exist_ok=True)
+    links = {}
+    for name, svg in images.items():
+        # A changed image gets a new URL so GitHub and browsers refresh the badge.
+        version = sha256(svg.encode("utf-8")).hexdigest()[:12]
+        filename = f"{name}-{version}.svg"
+        target = assets / filename
+        if not target.is_file() or target.read_text(encoding="utf-8") != svg:
+            target.write_text(svg, encoding="utf-8")
+        links[name] = f"./assets/github-stats/{filename}"
+
+    updated = BADGE_LINK.sub(lambda match: links[match["name"]], original)
+    if updated != original:
+        readme.write_text(updated, encoding="utf-8")
+        for match in matches:
+            if match[0] != links[match["name"]]:
+                (root / match[0]).unlink(missing_ok=True)
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("owner")
     args = parser.parse_args()
     repositories, stars, forks = totals(args.owner)
     images = {
-        "stars.svg": badge("Stars", stars, 58, STAR),
-        "forks.svg": badge("Forks", forks, 59, FORK),
+        "stars": badge("Stars", stars, 58, STAR),
+        "forks": badge("Forks", forks, 59, FORK),
     }
-    ASSETS.mkdir(parents=True, exist_ok=True)
-    for filename, image in images.items():
-        (ASSETS / filename).write_text(image, encoding="utf-8")
+    publish_badges(ROOT, images)
     print(f"{repositories} public repositories, {stars} stars, {forks} forks")
 
 
