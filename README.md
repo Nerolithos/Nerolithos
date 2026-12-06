@@ -6,8 +6,8 @@
 <p>
   <a href="https://github.com/Nerolithos/Bathophobia" title="Bathophobia">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/bathophobia/autumn-night-dark.gif">
-      <img src="./assets/bathophobia/autumn-night.gif" width="480" alt="Y3 CSE UG from CUHKSZ, Full-stack Dev, AI Engineer, Pixiv artist, and current job as web admin">
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/bathophobia/autumn-day-dark.gif">
+      <img src="./assets/bathophobia/autumn-day.gif" width="480" alt="Y3 CSE UG from CUHKSZ, Full-stack Dev, AI Engineer, Pixiv artist, and current job as web admin">
     </picture>
   </a>
 </p>
@@ -27,6 +27,9 @@
 </div>
 
 ## About Me
+
+[![Total stars across public repositories](./assets/github-stats/stars.svg)](https://github.com/Nerolithos?tab=repositories)
+[![Total branches across public repositories](./assets/github-stats/branches.svg)](https://github.com/Nerolithos?tab=repositories)
 
 - 🛠️ Interested in **LLM (tech-wise), Infovis, automation, AI4B, marketing & finance, chemistry/mineralogy, GUI design, game design** etc.
 - 🎨 Commission-based [Illustrator](https://p.nero-lithos.com/) who draws (Gatcha) Fanfic or PersonaDesign with **Procreate** since Feb. 2025.
