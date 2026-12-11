@@ -1,15 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="91" height="22" role="img" aria-label="Forks: 18">
-  <title>Forks: 18</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="99" height="22" role="img" aria-label="Forks: 414">
+  <title>Forks: 414</title>
   <defs>
     <linearGradient id="surface" x2="0" y2="1" gradientUnits="objectBoundingBox">
       <stop stop-color="#fcfcfc"/><stop offset="1" stop-color="#ececec"/>
     </linearGradient>
   </defs>
   <rect x=".5" y=".5" width="59" height="21" rx="2.5" fill="url(#surface)" stroke="#c9c9c9"/>
-  <path d="M65 .5h23q2 0 2 2v17q0 2-2 2h-23v-7l-4-3.5 4-3.5Z" fill="#fafafa" stroke="#c9c9c9" stroke-linejoin="round"/>
+  <path d="M65 .5h31q2 0 2 2v17q0 2-2 2h-31v-7l-4-3.5 4-3.5Z" fill="#fafafa" stroke="#c9c9c9" stroke-linejoin="round"/>
   <path d="M4.5 5.5v1a3.5 3.5 0 0 0 7 0v-1M8 10v.5M4.5 2.5a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3Zm7 0a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3ZM8 10.5a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3Z" transform="translate(5 3)" fill="none" stroke="#24292f" stroke-width="1.5" stroke-linecap="round"/>
   <g fill="#24292f" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="600">
     <text x="24" y="15">Forks</text>
-    <text x="77.5" y="15" text-anchor="middle">18</text>
+    <text x="81.5" y="15" text-anchor="middle">414</text>
   </g>
 </svg>
