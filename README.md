@@ -33,6 +33,7 @@
 
 - 🛠️ Interested in **LLM (tech-wise), Infovis, automation, AI4B, marketing & finance, chemistry/mineralogy, GUI design, game design** etc.
 - 🎨 Commission-based [Illustrator](https://p.nero-lithos.com/) who draws (Gatcha) Fanfic or PersonaDesign with **Procreate** since Feb. 2025.
+- Code Contributor (via merged PRs): [Plots.jl](https://github.com/JuliaPlots/Plots.jl/pull/5888)、[bbwatch(CUHKSZ)](https://github.com/jsyzlbw/bbwatch/pull/5)…
 
 ## Tech Stack
 
