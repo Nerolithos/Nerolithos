@@ -6,8 +6,8 @@
 <p>
   <a href="https://github.com/Nerolithos/Bathophobia" title="Bathophobia">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/bathophobia/autumn-day-dark.gif">
-      <img src="./assets/bathophobia/autumn-day.gif" width="480" alt="Y3 CSE UG from CUHKSZ, Full-stack Dev, AI Engineer, Pixiv artist, and current job as web admin">
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/bathophobia/autumn-night-dark.gif">
+      <img src="./assets/bathophobia/autumn-night.gif" width="480" alt="Y3 CSE UG from CUHKSZ, Full-stack Dev, AI Engineer, Pixiv artist, and current job as web admin">
     </picture>
   </a>
 </p>
@@ -28,7 +28,7 @@
 
 ## About Me
 
-[![Total stars across owned and code-contributed public repositories](./assets/github-stats/stars-49726cd2e11f.svg)](https://github.com/Nerolithos?tab=repositories)
+[![Total stars across owned and code-contributed public repositories](./assets/github-stats/stars-9d56cb07ea37.svg)](https://github.com/Nerolithos?tab=repositories)
 [![Total forks across owned and code-contributed public repositories](./assets/github-stats/forks-b3264e19cc13.svg)](https://github.com/Nerolithos?tab=repositories)
 
 - 🛠️ Interested in **LLM (tech-wise), Infovis, automation, AI4B, marketing & finance, chemistry/mineralogy, GUI design, game design** etc.
