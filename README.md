@@ -28,7 +28,7 @@
 
 ## About Me
 
-[![Total stars across owned and code-contributed public repositories](./assets/github-stats/stars-dda8d36c5d47.svg)](https://github.com/Nerolithos?tab=repositories)
+[![Total stars across owned and code-contributed public repositories](./assets/github-stats/stars-e0c27a69a456.svg)](https://github.com/Nerolithos?tab=repositories)
 [![Total forks across owned and code-contributed public repositories](./assets/github-stats/forks-640c86730995.svg)](https://github.com/Nerolithos?tab=repositories)
 
 - 🛠️ Interested in **LLM (tech-wise), Infovis, automation, AI4B, marketing & finance, chemistry/mineralogy, GUI design, game design** etc.
