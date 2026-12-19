@@ -29,7 +29,7 @@
 ## About Me
 
 [![Total stars across owned and code-contributed public repositories](./assets/github-stats/stars-506894de81ba.svg)](https://github.com/Nerolithos?tab=repositories)
-[![Total forks across owned and code-contributed public repositories](./assets/github-stats/forks-722926ad7b02.svg)](https://github.com/Nerolithos?tab=repositories)
+[![Total forks across owned and code-contributed public repositories](./assets/github-stats/forks-5ae99b7d8268.svg)](https://github.com/Nerolithos?tab=repositories)
 
 - 🛠️ Interested in **LLM (tech-wise), Infovis, automation, AI4B, marketing & finance, chemistry/mineralogy, GUI design, game design** etc.
 - 🎨 Commission-based [Illustrator](https://p.nero-lithos.com/) who draws (Gatcha) Fanfic or PersonaDesign with **Procreate** since Feb. 2025.
