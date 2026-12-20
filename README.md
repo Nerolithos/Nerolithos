@@ -29,11 +29,11 @@
 ## About Me
 
 [![Total stars across owned and code-contributed public repositories](./assets/github-stats/stars-506894de81ba.svg)](https://github.com/Nerolithos?tab=repositories)
-[![Total forks across owned and code-contributed public repositories](./assets/github-stats/forks-5ae99b7d8268.svg)](https://github.com/Nerolithos?tab=repositories)
+[![Total forks across owned and code-contributed public repositories](./assets/github-stats/forks-5ae99b7d8268.svg)](https://github.com/Nerolithos?tab=repositories) (Counting contributing repositories)
 
 - 🛠️ Interested in **LLM (tech-wise), Infovis, automation, AI4B, marketing & finance, chemistry/mineralogy, GUI design, game design** etc.
+- Code Contributor (via merged PRs): [Plots.jl](https://github.com/JuliaPlots/Plots.jl/pull/5888)、[Awesome-open-geoscience](https://github.com/softwareunderground/awesome-open-geoscience/pull/246#event-39781542346)、[bbwatch(CUHKSZ)](https://github.com/jsyzlbw/bbwatch/pull/5)…
 - 🎨 Commission-based [Illustrator](https://p.nero-lithos.com/) who draws (Gatcha) Fanfic or PersonaDesign with **Procreate** since Feb. 2025.
-- Code Contributor (via merged PRs): [Plots.jl](https://github.com/JuliaPlots/Plots.jl/pull/5888)、[bbwatch(CUHKSZ)](https://github.com/jsyzlbw/bbwatch/pull/5)…
 
 ## Tech Stack
 
@@ -43,7 +43,7 @@
 ### Experience
 
 - ![Meituan AI Hackathon](https://img.shields.io/static/v1?label=Hackathon&message=Meituan%201st%20AI%20Hackathon&color=FFD100&style=flat-square&logo=meituan&logoColor=white)
-  &nbsp;·&nbsp; Built [delivery optimization Agent](https://github.com/Nerolithos/MTASA) (Harness) with @W111aaam&nbsp;·&nbsp; May 2026
+  &nbsp;·&nbsp; Built [delivery optimization Agent](https://github.com/Nerolithos/MTASA) ([Harness](https://github.com/Nerolithos/GST-Harness)) with @W111aaam&nbsp;·&nbsp; May 2026
 
 - <p>
     <img src="./assets/SPDB.png" height="24" alt="SPDB logo">
@@ -61,7 +61,7 @@
 
 - [![Sunnyseeds NPO](./assets/Sunnyseeds.svg)](https://www.sunnyseeds.org/) · Contracted website admin&nbsp;·&nbsp; Oct 2026~
 
-- Worked under Prof. ZOU Jin's research group (Assist-Dean of HSS-CUHKSZ) for biodiversity&nbsp;·&nbsp; Oct 2026~
+- Worked as RA under Prof. ZOU Jin's (Assist-Dean of HSS-CUHKSZ) research group for biodiversity&nbsp;·&nbsp; Oct 2026~
 
 
 
