@@ -6,8 +6,8 @@
 <p>
   <a href="https://github.com/Nerolithos/Bathophobia" title="Bathophobia">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/bathophobia/autumn-night-dark.gif">
-      <img src="./assets/bathophobia/autumn-night.gif" width="480" alt="Y3 CSE UG from CUHKSZ, Full-stack Dev, AI Engineer, Pixiv artist, and current job as web admin">
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/bathophobia/autumn-day-dark.gif">
+      <img src="./assets/bathophobia/autumn-day.gif" width="480" alt="Y3 CSE UG from CUHKSZ, Full-stack Dev, AI Engineer, Pixiv artist, and current job as web admin">
     </picture>
   </a>
 </p>
