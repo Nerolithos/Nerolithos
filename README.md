@@ -28,8 +28,8 @@
 
 ## About Me
 
-[![Total stars across owned and code-contributed public repositories](./assets/github-stats/stars-3728c2aa3595.svg)](https://github.com/Nerolithos?tab=repositories)
-[![Total forks across owned and code-contributed public repositories](./assets/github-stats/forks-a0a2c793cd07.svg)](https://github.com/Nerolithos?tab=repositories) (Counting contributing repositories)
+[![Total stars across owned and code-contributed public repositories](./assets/github-stats/stars-ed43d70a4a4e.svg)](https://github.com/Nerolithos?tab=repositories)
+[![Total forks across owned and code-contributed public repositories](./assets/github-stats/forks-8a96e8ca34c4.svg)](https://github.com/Nerolithos?tab=repositories) (Counting contributing repositories)
 
 - 🛠️ Interested in **LLM (tech-wise), Infovis, automation, AI4B, marketing & finance, chemistry/mineralogy, GUI design, game design** etc.
 - **Code Contributor** (via merged PRs): [Plots.jl](https://github.com/JuliaPlots/Plots.jl/pull/5888)、[pandoc](https://github.com/jgm/pandoc/pull/12304)、[Awesome-open-geoscience](https://github.com/softwareunderground/awesome-open-geoscience/pull/246#event-39781542346)、[bbwatch(CUHKSZ)](https://github.com/jsyzlbw/bbwatch/pull/5)…
